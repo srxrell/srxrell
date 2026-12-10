@@ -63,4 +63,4 @@ A true programmer won’t view artificial intelligence as a problem; he’ll tur
 ## 📬 Contact  
 
 [![Telegram](https://img.shields.io/badge/Telegram-2F80ED?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/caelis1784)  [![Telegram Channel](https://img.shields.io/badge/Channel-2F80ED?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/serellvorne)  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:serrelvorne@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/Linkedin-2F80ED?style=for-the-badge&logo=Linkedin&logoColor=white)]([https://t.me/caelis1784](https://www.linkedin.com/in/abdylla-shamyradov-336931454/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F80ED?style=for-the-badge&logo=LinkedIn&logoColor=white)]([https://t.me/caelis1784](https://www.linkedin.com/in/abdylla-shamyradov-336931454/))
